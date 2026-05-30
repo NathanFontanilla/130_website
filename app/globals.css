@@ -1,0 +1,173 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #f5f4ef;
+  --text: #000000;
+  --border: #000000;
+  --font-serif: var(--font-instrument-serif), Georgia, serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    "Liberation Mono", "Courier New", monospace;
+}
+
+@theme inline {
+  --color-background: var(--bg);
+  --color-foreground: var(--text);
+  --font-serif: var(--font-serif);
+  --font-mono: var(--font-mono);
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-mono);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+a {
+  color: inherit;
+}
+
+.site-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 48px 24px 80px;
+}
+
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+.nav-link {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.nav-link:hover {
+  text-decoration-thickness: 2px;
+}
+
+.nav-link-active {
+  text-decoration-thickness: 2px;
+}
+
+.note-card {
+  display: block;
+  border: 1px solid var(--border);
+  padding: 8px 12px;
+  transition: background-color 0.15s ease;
+}
+
+.note-card:hover {
+  background-color: rgba(0, 0, 0, 0.03);
+}
+
+.note-card-featured {
+  border-bottom-width: 3px;
+  border-right-width: 3px;
+}
+
+.timeline {
+  position: relative;
+  padding-left: 24px;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: 8px;
+  bottom: 8px;
+  width: 1px;
+  background-color: var(--border);
+}
+
+.timeline-item {
+  position: relative;
+  padding: 16px 0;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -24px;
+  top: 24px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--border);
+  transform: translateX(calc(-50% + 4px));
+}
+
+.note-prose h2,
+.note-prose h3,
+.note-prose h4 {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  margin-top: 2em;
+  margin-bottom: 0.75em;
+}
+
+.note-prose h2 {
+  font-size: 1.5rem;
+}
+
+.note-prose h3 {
+  font-size: 1.25rem;
+}
+
+.note-prose h4 {
+  font-size: 1.1rem;
+}
+
+.note-prose p {
+  margin-bottom: 1em;
+}
+
+.note-prose ul,
+.note-prose ol {
+  margin-bottom: 1em;
+  padding-left: 1.5em;
+}
+
+.note-prose li {
+  margin-bottom: 0.25em;
+}
+
+.note-prose code {
+  background-color: rgba(0, 0, 0, 0.06);
+  padding: 0.1em 0.3em;
+  font-size: 0.9em;
+}
+
+.note-prose pre {
+  background-color: rgba(0, 0, 0, 0.06);
+  padding: 12px;
+  overflow-x: auto;
+  margin-bottom: 1em;
+}
+
+.note-prose pre code {
+  background: none;
+  padding: 0;
+}
+
+.note-prose a {
+  text-decoration: underline;
+}
+
+.metadata-grid {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  gap: 8px 16px;
+  margin-bottom: 32px;
+  font-size: 14px;
+}
+
+.metadata-label {
+  color: rgba(0, 0, 0, 0.6);
+}
