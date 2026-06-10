@@ -6,6 +6,7 @@ import { usePathname } from "next/navigation";
 const navItems = [
   { href: "/", label: "Home" },
   { href: "/notes", label: "Notes" },
+  { href: "/extra", label: "Extra" },
   { href: "/about", label: "About" },
 ];
 
